@@ -283,7 +283,8 @@ public class Dictionary {
       "gamaleu", "safranòria", "forquillada", "mossar", "buldroi", "llauseta", "bosníac", "escarrufador", "priàpic",
       "amagable", "boscarró", "lleterosa", "espòlits", "cri-cri", "violinaire", "gatillop", "comunot", "boni",
       "despavimentar", "aficadís", "carré", "dia cominal", "trencavagues", "tatano", "fisicitat", "nuassa",
-      "meteotsunami", "antropitzar", "travament");
+      "meteotsunami", "antropitzar", "travament", "refastinyós", "cricany", "gazauí", "desencadenador", "somnambúlic",
+      "geosíncron", "ceiró", "olendra", "barranquista", "batiament", "estrígol");
 
   Dictionary(ThesaurusConfig configuration) throws IOException {
 
@@ -303,7 +304,7 @@ public class Dictionary {
     ltCat.disableRule("EXIGEIX_VERBS_CENTRAL");
     ltCat.disableRule("DISFRUTAR");
     ltCat.disableRule("EXIGEIX_POSSESSIUS_V");
-    ltCat.disabledRule("FRASE_INFINITIU");
+    ltCat.disableRule("FRASE_INFINITIU");
     ltCat.disableCategory(new CategoryId("PUNCTUATION"));
     ltCatVal.disableRule("UPPERCASE_SENTENCE_START");
     tagger = (CatalanTagger) ltCatVal.getLanguage().getTagger();
