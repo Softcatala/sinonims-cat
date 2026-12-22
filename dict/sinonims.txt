@@ -2663,7 +2663,7 @@
 -adv: d'ara endavant, d'avui endavant, en endavant, d'ara en avant, de hui en avant, d'ací en avant, des d'ara, a partir d'ara
 -adv: d'ofici, obligadament, reglamentàriament
 -adv: d'un colp, d'una vegada, d'una volta, d'un cop
--adv: d'un dia a l'altre, d'avui a demà, d'un moment a l'altre, d'un dia per l'altre, avui per demà
+-adv: d'un dia a l'altre, d'avui a demà, d'un moment a l'altre, d'un dia per l'altre, avui per demà, de hui a demà, de hui per a demà
 -adv: d'una hora lluny, des de lluny
 -adv: d'una tongada, en una sola vegada, sense interrupcions, d'una tirada, de cop, de colp, a l'encop, d'una tandada, en un viatge
 -adv: da capo (italià), des del principi, de nou, al principi
@@ -2770,7 +2770,7 @@
 -adv: en peu d'igualtat, d'igual a igual, en les mateixes condicions
 -adv: en públic, a la vista, en privat (antònim), públicament, a la faç del món, a porta oberta, de cara a la galeria, a plena llum, d'amagat (antònim)
 -adv: en remull, a remulla
--adv: en retorn, en compensació, en recompensa, en reciprocitat, en paga, per paga, en canvi, en escanvi
+-adv: en retorn, per retorn, en compensació, en recompensa, en reciprocitat, en paga, per paga, en canvi, en escanvi
 -adv: en solitari, en soledat, en solitud, sol, sense companyia, a soles, aïlladament, isoladament, separadament, per separat
 -adv: en va, sense efecte, debades, inútilment, endebades
 -adv: en venda, de venda, per vendre
@@ -4107,7 +4107,7 @@
 -n: agafador (NOFEM), aferrador, agafall, banyó, empunyadura, mànec, maneta, manilla, nansa, pom, aferrall, aferratall, ansa, barana, subjectador, agafes, telera
 -n: agalàctia, agalàxia
 -n: agar, agar-agar
--n: agave, atzavara, pitera, donarda, pita, pitalassa
+-n: agave, atzavara, pitera, donarda, pita, pitalassa, maguei
 -n: agenèsia, agenesi
 -n: agnició, anagnòrisi
 -n: agnus, agnusdei
@@ -5319,7 +5319,7 @@
 -n: coiot, llop de les praderies
 -n: coit anal, grec (NOFEM col·loquial), sodomia
 -n: coit interromput, coit incomplet, coitus interruptus
--n: coit, còpula, ajuntament, acoblament, fornicació, concúbit, clau (m; col·loquial), acte sexual, copulació, pardalada (col·loquial), piuada (col·loquial), paria, unió carnal, conjunció, penetració, munta (cavall; ase), relacions sexuals, relacions íntimes (eufemisme), sexe, acte carnal, acostament
+-n: coit, còpula, ajuntament, acoblament, fornicació, concúbit, clau (m; col·loquial), acte sexual, copulació, pardalada (col·loquial), piuada (col·loquial), paria, unió carnal, conjunció, penetració, munta (cavall; ase), relacions sexuals, relacions íntimes (eufemisme), sexe, acte carnal, acostament, cardada (col·loquial), barrinada (col·loquial)
 -n: coixesa, coixera, coixària
 -n: coixí, capçal, capcinal, galter, galtera, estormia, buirac (de les agulles), xalma, puf
 -n: coixí, esmorteïdor, molla, coixinet, encoixinat, encoixinada
@@ -6390,7 +6390,7 @@
 -n: estació, temporada, temps
 -n: estada, estaria, aturada, parada, residència, habitació, sojorn, estació, estatge, posada, arrest (antic), pernoctació, nit d'estada, nit
 -n: estafa, papadiners, engany, estafada, frau (m), enganyabovos, enganyabadocs, estrafolleria, gatada
--n: estalactita, degotall, caramell
+-n: estalactita, degotall, caramell, candela, canelló
 -n: estalvis, racó
 -n: estampa, gravat, il·lustració, làmina, cromo, sant, dibuix, figura, imatge, ninot, caricatura, vinyeta
 -n: estampa, impremta, premsa, tòrcul, tipografia
@@ -8331,7 +8331,7 @@
 -n: paletuvi, mangle
 -n: palier, semieix
 -n: pallasso, histrió, bufó, albardà, clown, august (NOFEM)
--n: pallissa, palissa, gec, gec de llenya, atupada, llenya, fart de llenya, mà de llenya, gipó de llenya, ventim, tupada, passada de bastó, passada de vara, batuda (col·loquial), allisada, estomac, estomacada, tana (col·loquial), tacó, esbatussada, esbatussó, maltractament, tonyina (col·loquial), juli, espolsó (col·loquial), panadera (col·loquial), gec d'hòsties (col·loquial), gec de garrotades #sumanta/somanta?
+-n: pallissa, palissa, gec, gec de llenya, atupada, llenya, fart de llenya, mà de llenya, gipó de llenya, ventim, tupada, passada de bastó, passada de vara, batuda (col·loquial), allisada, estomac, estomacada, tana (col·loquial), tacó, esbatussada, esbatussó, maltractament, tonyina (col·loquial), juli, espolsó (col·loquial), panadera (col·loquial), gec d'hòsties (col·loquial), gec de garrotades, cardada #sumanta/somanta?
 -n: palma, palmó, fas
 -n: palmitina, tripalmitina
 -n: palpebritis, blefaritis
@@ -9350,7 +9350,7 @@
 -n: samarreta, camiseta, garibaldina, camisola, alcandora (antic), dessuadora, mallot, mariol·lo
 -n: sanaporcs, sanatruges
 -n: sanció, multa, càstig, castic, condemna, pena, puniment, punició, galeres, penalització
--n: sanció, ratificació, autorització, permís, aprovació, validació, vènia, anuència, aquiescència, consentiment, adopció, legitimació, acceptació, adhesió, conformitat, assentiment, sufragi, suport, acord, vistiplau # recolzament (impròpiament)
+-n: sanció, ratificació, autorització, permís, aprovació, validació, vènia, anuència, aquiescència, consentiment, adopció, legitimació, acceptació, adhesió, conformitat, assentiment, sufragi, suport, acord, vistiplau, referendament # recolzament (impròpiament)
 -n: sandra, lucioperca
 -n: sandàraca, realgar
 -n: sang, crúor, sèrum, sangassa, sangota, sangada
@@ -9648,6 +9648,7 @@
 -n: sèpsia, septicèmia, virèmia, infecció
 -n: sèrie, gamma, espectre, gradació, escala, rang, ventall
 -n: sèrie, successió, gamma, seqüència, seguit, cadena, bateria, assortiment, conjunt, repertori, joc, rast, rest, rastell, rastellera, tirallonga, tanda, tongada, tandada, ratxa, reguitzell, reguitzer, tirada, lletania, enumeració, encadenament, connexió, càfila, enfilall, carrell, dena, panòplia, serrerada, carrusel, ventall
+-n: sèsam, alegria
 -n: sèu (ort. pre-2017), seu, greix, llard, sagí, ensunya, untet, saïm
 -n: sépia, sípia, sepionet, sepió, castanyó
 -n: séquia, fillola, fillol (NOFEM), assarb, braçal, braç, branc, corredora, sequiol, derramador, gola, mare, ramal, rec, reguer, salvadany, segla, canal (m), reguerot, reguerall, regueró, reguerol, eixauc, eixau
