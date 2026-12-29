@@ -2110,7 +2110,7 @@
 -adj: resposter, respostejador
 -adj: restauratiu, reparador, reconstituent
 -adj: restrictiu, limitador, coartador, coercitiu, limitant
--adj: restringent, restrenyedor
+-adj: restringent, restrenyedor, astringent, estíptic, antidiarreic #constrenyedor
 -adj: restringible, limitable
 -adj: retardatriu, retardadora
 -adj: reticent, refractari, renitent, contrari, oposat, repropi, repatani, repatà, resistent, irreductible, poc inclinat (FEM poc inclinada), al·lèrgic (sentit figurat)
@@ -4222,6 +4222,7 @@
 -n: alumne, seminarista, col·legial, universitari, aprenent, cadet, carabassaire, deixeble, pàrvul, becari, oïdor, normalista, educand, escolar, oient, estudiant, doctorand, discent
 -n: alzina, alzinera, aulina, bellotera, carrasca, glaner, surera, surer, surolí
 -n: alzinall, alzinenc
+-n: al·lucinació, visió, miratge, delusió, engany, autoengany, onirisme, barruf
 -n: al·lucinogen, psicofàrmac, psicòtrop (NOFEM), psicotròpic (NOFEM)
 -n: al·lusió, referència, citació, cita, menció, esment, desesment (antònim)
 -n: al·lèrgia, pol·linosi, autoal·lèrgia, hipersensibilitat, sensibilització, susceptibilitat
@@ -4615,7 +4616,7 @@
 -n: balcó, galeria, tribuna, badador, llotja, mirador, obertura, veranda, balcona, miranda, balconada, eixidor, eixida, badiu, terrassa, talaia, badador (NOFEM), belvedere (italià)
 -n: balda, baldó, baldeta, baldelló, baldovell, bernat, ferroparet, tanca, barra, cadellet, baldufell
 -n: baldadura, tolidura
--n: baldufa, giroscopi, trompa, burot, trompitxol, balladora
+-n: baldufa, giroscopi, trompa, burot, trompitxol, balladora, virolet, ventureta, ballaruga
 -n: baleguer, balegar
 -n: balena, cetaci (ordre), rorqual, beluga, catxalot, narval, orca, iubarta
 -n: baliva, minova
@@ -6115,7 +6116,7 @@
 -n: encasament, encasellament
 -n: encasellat (NOFEM), encasellament
 -n: encavallament, encavalcament
--n: encegament, ofuscació, obcecació, ofuscament, al·lucinació, visions, ceguetat, obnubilació, ceguesa, enfosquiment, miratge, enlluernament, delusió, engany, autoengany, onirisme
+-n: encegament, ofuscació, obcecació, ofuscament, ceguetat, obnubilació, ceguesa, enfosquiment, enlluernament
 -n: encegament, ofuscació, obcecació, ofuscament, obnubilació, ceguesa, ceguetat, fanatisme
 -n: encensada, encensament
 -n: encenser, turíbul, braseret
@@ -10796,7 +10797,7 @@
 -v: atribuir-se mèrits, posar-se galons, penjar-se una medalla, posar-se una medalla, donar-se importància, vanagloriar-se, presumir, fer ufana, mestrejar
 -v: atribuir-se, arrogar-se, apropiar-se, adjudicar-se, apoderar-se, assumir, usurpar
 -v: aturar-se, deturar-se, parar-se, encallar-se, encallar, detenir-se, empantanar-se, empantanegar-se
--v: augmentar, acréixer, ampliar, engrandir, incrementar, eixamplar, allargar, expandir, prolongar, desenvolupar, estendre, perllongar, distendre, intensificar, dilatar, inflar, créixer, pujar, elevar, multiplicar, sobrecréixer, acumular, refermar, recruar, reduplicar, doblar, repuntar, amplificar, maximitzar #separar
+-v: augmentar, acréixer, ampliar, engrandir, incrementar, eixamplar, allargar, expandir, prolongar, desenvolupar, estendre, perllongar, distendre, intensificar, dilatar, inflar, créixer, pujar, elevar, multiplicar, sobrecréixer, acumular, refermar, recruar, reduplicar, doblar, repuntar, amplificar, maximitzar, disparar-se #separar
 -v: auspiciar, recomanar, protegir, patrocinar
 -v: avalar, fiançar, garantir, respondre, abonar, salvaguardar, premunir
 -v: avaluar, apreciar, diagnosticar, estimar, valorar, comptar, quantificar, apreuar, cotitzar, calcular, peritar, pressupostar, mesurar, aforar, amidar, prear, graduar, qualificar, existimar (antic), suputar, taxar, computar, fer un capmàs, alfarrassar, apamar, tallar, apassar, vogir (fer de contorn), tenir, fer, arquejar, tirar, calibrar, cronometrar, cubicar, pesar, sospesar, commensurar, destrar (antic), cadenar, acanar, canejar, compassar, determinar, xifrar, tarar
