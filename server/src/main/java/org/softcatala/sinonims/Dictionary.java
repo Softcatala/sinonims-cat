@@ -49,6 +49,8 @@ public class Dictionary {
   private static TreeMap<String, Set<String>> secondDictIndex = new TreeMap<String, Set<String>>();
   // llista d'entrades, des de sinonims.txt
   private static List<Entry> entries = new ArrayList<>();
+  // índex d'entrades per identificador (id_...)
+  private static Map<String, Entry> entriesById = new LinkedHashMap<>();
 
   // llista que conserva majúscules i minúscules
   private static Set<String> mainIndexSet = new HashSet<>();
@@ -58,6 +60,7 @@ public class Dictionary {
 
   static final Pattern wordAndComment = Pattern.compile("\\s*(.+?)\\s*\\((.+)\\)\\s*");
   static final Pattern Comments = Pattern.compile("(.+?)#.+");
+  static final Pattern EntryIdentifier = Pattern.compile("^-(id_[^:]+):\\s*(.+)$");
 
   private static JLanguageTool ltCat;
   private static JLanguageTool ltCatVal;
@@ -704,6 +707,12 @@ public class Dictionary {
       return "Empty line";
     }
     line = line.replaceAll("\\\\:", "_DOS_PUNTS_");
+    String id = "";
+    Matcher idMatcher = EntryIdentifier.matcher(line);
+    if (idMatcher.matches()) {
+      id = idMatcher.group(1);
+      line = "-" + idMatcher.group(2);
+    }
     String[] parts = line.split(":");
     if (!line.startsWith("-") || parts.length != 2) {
       return ("Error in source dictionary, line: " + line + "\n");
@@ -772,8 +781,11 @@ public class Dictionary {
     }
 
     words.sort(new ElementSortComparator());
-    Entry e = new Entry(extractWordComment(grammarCat), words);
+    Entry e = new Entry(id, extractWordComment(grammarCat), words);
     entries.add(e);
+    if (!id.isEmpty()) {
+      entriesById.put(id, e);
+    }
     Integer position = entries.size() - 1;
     for (Word w : e.synonimWords) {
       if (!w.getOriginalComment().contains("antònim")) {
@@ -1005,9 +1017,11 @@ public class Dictionary {
               }
               if (isAntonym) {
                 Entry entry = new Entry(entries.get(i).grammarCategory, entries.get(i).comment, synonyms);
+                entry.id = entries.get(i).id;
                 resultsMap.get(key).antonymEntries.add(entry);
               } else {
                 Entry entry = new Entry(entries.get(i).grammarCategory, entries.get(i).comment, synonyms, antonyms);
+                entry.id = entries.get(i).id;
                 resultsMap.get(key).synonymEntries.add(entry);
               }
             }
@@ -1137,6 +1151,7 @@ public class Dictionary {
     mainIndexSet.clear();
     mainIndex.clear();
     entries.clear();
+    entriesById.clear();
     try (BufferedReader br = new BufferedReader(new FileReader(conf.auxFile))) {
       String line;
       String mode = "";
@@ -1173,6 +1188,9 @@ public class Dictionary {
           case "===entries===":
             Entry e = new Entry(line);
             entries.add(e);
+            if (!e.id.isEmpty()) {
+              entriesById.put(e.id, e);
+            }
             break;
           }
 
@@ -1189,6 +1207,10 @@ public class Dictionary {
 
   private String unescape(String s) {
     return s.replaceAll("_COMA_", ",").replaceAll("_DOS_PUNTS_", ":");
+  }
+
+  Entry getEntryById(String id) {
+    return entriesById.get(id);
   }
 
 }
